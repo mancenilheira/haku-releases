@@ -9,7 +9,7 @@
     <img src="https://img.shields.io/badge/Idioma-Portugu%C3%AAs-8B63E8?style=flat-square&amp;labelColor=18181B" alt="Português" />
   </p>
   <p>
-    <a href="https://github.com/mancenilheira/haku-releases/releases/tag/v1.0.0-beta.5"><strong>↓ Baixar a beta 5</strong></a>
+    <a href="https://github.com/mancenilheira/haku-releases/releases/download/v1.0.0-beta.6/haku-1.0.0-beta.6-arm64.apk"><strong>↓ Baixar a beta 6</strong></a>
     &nbsp; · &nbsp; <a href="https://github.com/mancenilheira/haku-releases/releases">Notas das versões</a>
     &nbsp; · &nbsp; <a href="ROADMAP.md">O que vem depois</a>
   </p>
@@ -31,9 +31,15 @@ O Haku reúne sua biblioteca, o que você quer conhecer e aquela leitura que fic
 
 <sub>¹ Disponível após baixar o modelo de tradução.</sub>
 
+## O que chegou na beta 6
+
+O MangaDex passou a fazer parte da busca, da leitura e dos downloads. No Servidor 2, procure pelo título em português. O leitor também ganhou tela cheia que esconde as barras do Android. Se a verificação do aparelho vencer, o Haku tenta renová-la automaticamente.
+
+**Recursos experimentais.** SceneLink permite recortar cenas, SoundPrint mostra músicas relacionadas e X-Ray traz curiosidades de episódios quando disponíveis. Together, transmissão para TV, Vision e MangaLens também estão em teste. Algumas TVs via DLNA podem não reproduzir o episódio em M3U8, mesmo com a conversão. [Veja as notas da beta 6](https://github.com/mancenilheira/haku-releases/releases/tag/v1.0.0-beta.6).
+
 ## Comece por aqui
 
-1. **[Abra a página da beta](https://github.com/mancenilheira/haku-releases/releases/tag/v1.0.0-beta.5)** e baixe o arquivo `haku-1.0.0-beta.5-arm64.apk`.
+1. **[Abra a página da beta](https://github.com/mancenilheira/haku-releases/releases/tag/v1.0.0-beta.6)** e baixe o arquivo `haku-1.0.0-beta.6-arm64.apk`.
 2. Abra o APK no celular. Se o Android pedir, autorize a instalação pelo navegador ou gerenciador de arquivos que você está usando.
 3. Entre no Haku e siga o tutorial para conhecer a biblioteca e os caminhos de leitura.
 
