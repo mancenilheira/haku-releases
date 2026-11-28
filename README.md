@@ -18,6 +18,21 @@
 
 ---
 
+## Por dentro do Haku
+
+<table>
+  <tr>
+    <td width="33%"><img src="assets/telas/obra.jpg" alt="Ficha de Updater com a capa e os detalhes do manhwa" /></td>
+    <td width="33%"><img src="assets/telas/leitor.jpg" alt="Menu do leitor com rolagem contínua e direções de leitura" /></td>
+    <td width="33%"><img src="assets/telas/episodios.jpg" alt="Lista de episódios com o quarto episódio marcado para continuar" /></td>
+  </tr>
+  <tr>
+    <td><strong>Na estante</strong><br/>Reconheça a obra pela capa e consulte seus detalhes.</td>
+    <td><strong>Entre páginas</strong><br/>Leia em rolagem contínua ou passe uma página por vez.</td>
+    <td><strong>Na próxima sessão</strong><br/>Encontre o episódio em que parou e continue dali.</td>
+  </tr>
+</table>
+
 ## Para quem sempre tem uma obra em andamento
 
 O Haku reúne sua biblioteca, o que você quer conhecer e aquela leitura que ficou pela metade. Conecte sua conta do AniList para acompanhar listas, avaliações e progresso — e explore o resto no seu ritmo.
