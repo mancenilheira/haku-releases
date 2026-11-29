@@ -25,7 +25,7 @@ O próximo passo é comparar como outros leitores lidam com essas páginas. Vamo
 
 Queremos que uma mudança em uma fonte possa ser corrigida no catálogo enquanto o APK instalado continua funcionando. O primeiro passo é testar mudanças no servidor com a versão pública do app. Se uma fonte fechar, a meta é permitir trocar de fonte preservando a estante e o progresso, com confirmação quando a numeração dos capítulos divergir.
 
-## Uma IA à escolha de quem usa · em estudo
+## Uma IA à escolha de quem usa ( em estudo )
 
 A proposta é permitir atualizar modelos compatíveis sem reinstalar o Haku, importar um modelo próprio que o aparelho consiga executar ou conectar um provedor escolhido pela pessoa. A troca depende dos formatos e das operações que o app já entende. Um modelo que exija outro motor de execução pode precisar de uma atualização do APK.
 
