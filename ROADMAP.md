@@ -1,31 +1,26 @@
 # Os próximos passos do Haku
 
-O foco continua no Android. Esta lista mostra o que ainda falta validar ou desenvolver; não promete datas nem disponibilidade de serviços externos.
+O foco é o Android. Na beta 8 já dá para buscar obras do MangaDex, escolher capítulos em português quando disponíveis, ler no app e baixar para depois. Os avisos de capítulos acompanham a fonte e o idioma escolhidos. As notas de cada versão ficam na [página de releases](https://github.com/mancenilheira/haku-releases/releases).
 
-## Acompanhar após a beta 5
+## MangaLens · experimental
 
-A busca e a sincronização AniList + Kitsu, a exclusão de downloads, os ajustes do leitor e o visual das listas de capítulos/episódios foram entregues na beta 5. As correções do gateway também foram publicadas.
+O MangaLens já traduz falas sobre a página do mangá e permite consultar o original. O objetivo é ajudar quem quer continuar uma obra que ainda não tem tradução em português. Hoje, uma fala pode sair incompleta quando as letras são pequenas, o texto é vertical ou o balão tem fundo colorido.
 
-- Medir a sincronização automática com bibliotecas grandes e acompanhar conflitos de nota/status em uso real.
-- Acompanhar downloads em diferentes aparelhos, com bloqueio de tela, encerramento do processo e interrupções de rede.
-- Investigar novos relatos usando os registros de diagnóstico do app e do gateway.
+O próximo passo é comparar como outros leitores lidam com essas páginas. Vamos usar as mesmas cenas para descobrir onde o texto se perde, desde o reconhecimento das letras até a tradução e o encaixe da fala no balão.
 
-## MangaDex e lançamentos
+## Assistir junto e levar o episódio para a TV
 
-Integração planejada, ainda não implementada:
+- **Together · experimental.** O anfitrião já pode abrir uma sala e o convidado pode escolher sua edição e avisar que está pronto. Falta conferir em dois celulares se pausa, retomada e saltos no episódio continuam sincronizados.
+- **TV via DLNA · experimental.** O Haku já envia episódios compatíveis para a TV. O próximo teste é assistir a um episódio inteiro na TCL com o celular bloqueado e conferir se o contador da TV avança junto com o vídeo.
+- **Torrents e legendas · experimentais.** Validar no celular o início da reprodução enquanto o arquivo ainda baixa e conferir o sincronismo das legendas importadas ou obtidas por complemento.
+- **Fontes de anime.** A beta 8 corrigiu a reprodução em MP4 de Sushi Animes, AnimeQ e AnimesDrive. Vamos acompanhar falhas por fonte e episódio e ampliar a cobertura de abertura e encerramento onde houver marcações.
 
-1. Unir MangaDex, AniList e Kitsu na busca e na ficha da obra, usando correspondências verificadas e evitando duplicatas. Títulos parecidos, por si só, não serão suficientes para unir obras.
-2. Ampliar a área de lançamentos com capítulos novos das obras acompanhadas, indicando idioma e fonte e diferenciando traduções do mesmo capítulo.
-3. Integrar as obras disponíveis ao leitor e aos downloads do Haku, com a mesma interface e progresso local. Tratar capítulos extras, decimais e numeração por volume.
-4. Avaliar a conexão da conta MangaDex e a sincronização com as demais bibliotecas. Autenticação e campos compatíveis precisam ser confirmados na API antes de definir o alcance da integração. Para dados compatíveis, manter o maior progresso e pedir uma escolha quando nota ou status entrarem em conflito.
+## Biblioteca, capítulos e downloads
 
-A implementação começa pelo catálogo, pelos lançamentos e pela leitura. A sincronização entre as três contas vem depois da validação técnica, respeitando os limites e as condições de cada serviço.
+- Testar bibliotecas grandes do AniList e Kitsu, principalmente quando a nota ou o status de uma obra diverge entre as contas.
+- Conferir correspondências entre catálogos em obras com títulos parecidos, capítulos extras e numeração por volume. A conexão de uma conta MangaDex para sincronizar a biblioteca ainda está em estudo.
+- Acompanhar downloads em aparelhos diferentes, medir a velocidade e testar a retomada após uma queda de rede, bloqueio de tela ou encerramento do app.
 
-## Outras pendências
+## Mais adiante
 
-- Medir e melhorar a velocidade dos downloads quando houver gargalos identificados, respeitando os limites das fontes.
-- Ampliar a cobertura dos avisos e recursos de abertura/encerramento quando existirem dados compatíveis.
-- Revisar idiomas, interface e modelos de tradução antes de ampliar a experiência oferecida em português.
-- Concluir e testar a versão para PC antes de publicar instaladores ou releases dessa plataforma.
-
-O código permanece privado; este repositório é dedicado à distribuição do aplicativo. O roadmap pode mudar com os testes e a disponibilidade das integrações. Créditos e licenças de terceiros serão mantidos.
+Revisar idiomas e modelos de tradução e testar a experiência no PC antes de distribuir instaladores. Ainda não há data para a versão de PC.
