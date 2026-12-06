@@ -1,6 +1,6 @@
 <div align="center">
   <img src="assets/haku_mark.png" width="112" alt="Raposa branca e lilás do Haku" />
-  <h1>Haku</h1>
+  <h1>Haku (CLOSED)</h1>
   <p>Uma estante de bolso para quem lê mangá e manhwa e acompanha anime.<br/>Guarde onde parou e descubra a próxima história pelas obras que você já ama.</p>
   <p><a href="https://github.com/mancenilheira/haku-releases/releases"><strong>Baixar para Android</strong></a></p>
 </div>
